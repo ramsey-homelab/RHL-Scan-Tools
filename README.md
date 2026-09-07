@@ -6,15 +6,15 @@
 
 ## Who made this and why
 
-I'm Aaron — an IT professional, not a programmer. I hold a CCNA, CompTIA A+ and Network+, and I work in IT day to day. I run a homelab at home and I kept finding myself wishing I had a portable toolkit I could throw on a USB and run on any Windows machine without installing anything or jumping through hoops.
+I'm Aaron. I'm an IT professional, not a programmer. I hold a CCNA, CCNP, CompTIA A+ and Network+, and I work in IT day to day. I run a homelab at home and I kept finding myself wishing I had a portable toolkit I could throw on a USB and run on any Windows machine without installing anything or jumping through hoops.
 
 So I built one.
 
-I'm not a developer. These tools were built with significant help from AI (Claude, specifically), and I want to be upfront about that. I understand what the scripts do, I tested and iterated on them, and I stand behind them — but I didn't write every line from scratch and I'm not going to pretend otherwise.
+I'm not a developer. These tools were built with significant help from AI (Claude, specifically), and I want to be upfront about that. I understand what the scripts do, I tested and iterated on them, and I stand behind them, but I didn't write every line from scratch and I'm not going to pretend otherwise.
 
-The goal was simple: useful tools, professional output, zero install, runs anywhere. If that sounds useful to you, great. If you want to contribute improvements, even better — that's exactly why this is public.
+The goal was simple: useful tools, professional output, zero install, runs anywhere. If that sounds useful to you, great. If you want to contribute improvements, even better. That's exactly why this is public.
 
-The eventual plan for NST (the Network Scan Tool) is to charge a small amount — somewhere in the $5-10 range. Not to make a living, but to fund expanding my homelab so I can keep learning and building. Everything else stays free.
+The eventual plan for NST (the Network Scan Tool) is to charge a small amount (somewhere in the $5-10 range). Not to make a living, but to fund expanding my homelab so I can keep learning and building. Everything else stays free.
 
 ---
 
@@ -74,7 +74,7 @@ The Advanced Scan Tool uses MalwareBazaar for live malware hash lookups. A free 
 
 Contributions are welcome on the free tools (SST and SCT). Please read CONTRIBUTING.md before submitting a pull request.
 
-If you're an actual developer and you see something that could be done better — please say so. That's the whole point of putting this out there.
+If you're an actual developer and you see something that could be done better, please say so. That's the whole point of putting this out there.
 
 ---
 
